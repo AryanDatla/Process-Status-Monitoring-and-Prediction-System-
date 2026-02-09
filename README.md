@@ -124,9 +124,9 @@ python test_system.py
 ```
      [Webcam]
         ↓
-    ┌────────┐
-    │🟢🟡🔴 │  ← LED indicators or colored display
-    └────────┘
+    ┌───────────┐
+    │ 🟢 🟡 🔴 |  ← LED indicators or colored display
+    └───────────┘
 ```
 
 **Requirements:**
